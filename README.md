@@ -14,7 +14,9 @@
 
 ## Popular videos
 
-| | |
-|---|---|
-| <a href="https://www.youtube.com/shorts/lGJp7eiMFvI"><img src="https://i.ytimg.com/vi/lGJp7eiMFvI/maxresdefault.jpg" alt="They Dropped A Moon On Their Own Game"></a><br>**They Dropped A Moon On Their Own Game** | <a href="https://www.youtube.com/shorts/mEV45LdFCJA"><img src="https://i.ytimg.com/vi/mEV45LdFCJA/maxresdefault.jpg" alt="Valve Still Can't Count To Three"></a><br>**Valve Still Can't Count To Three** |
-| <a href="https://www.youtube.com/shorts/Sjm_6KWmo8U"><img src="https://i.ytimg.com/vi/Sjm_6KWmo8U/maxresdefault.jpg" alt="This Famous Monster Was Meant To Be A Pig"></a><br>**This Famous Monster Was Meant To Be A Pig** | <a href="https://www.youtube.com/shorts/0Gfe9JyHbKw"><img src="https://i.ytimg.com/vi/0Gfe9JyHbKw/maxresdefault.jpg" alt="This Secret Took 24 Years To Reach"></a><br>**This Secret Took 24 Years To Reach** |
+<p align="center">
+<a href="https://www.youtube.com/shorts/lGJp7eiMFvI"><img src="shorts/lGJp7eiMFvI.jpg" alt="They Dropped A Moon On Their Own Game" width="24%"></a>
+<a href="https://www.youtube.com/shorts/mEV45LdFCJA"><img src="shorts/mEV45LdFCJA.jpg" alt="Valve Still Can't Count To Three" width="24%"></a>
+<a href="https://www.youtube.com/shorts/Sjm_6KWmo8U"><img src="shorts/Sjm_6KWmo8U.jpg" alt="This Famous Monster Was Meant To Be A Pig" width="24%"></a>
+<a href="https://www.youtube.com/shorts/0Gfe9JyHbKw"><img src="shorts/0Gfe9JyHbKw.jpg" alt="This Secret Took 24 Years To Reach" width="24%"></a>
+</p>
